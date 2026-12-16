@@ -28,12 +28,13 @@ main{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;padding
 @media (max-width:800px){main{grid-template-columns:repeat(2,minmax(0,1fr))}header{position:static}}
 @media (max-width:520px){main{grid-template-columns:minmax(0,1fr)}}
 section{background:var(--panel);border:1px solid var(--line);scroll-margin-top:110px}
-section:target{border-color:var(--green)}
+section:target{border-color:var(--bright);box-shadow:0 0 0 2px var(--bright)}
+section:target h2{background:var(--bar);color:#fff}
+section:target h2::before,section:target h2 small{color:#fff}
 h2{display:flex;justify-content:space-between;margin:0;padding:4px 10px;border-bottom:1px solid var(--line);background:#132513;color:var(--grey);font-size:16px}
 h2::before{content:">";color:var(--green);margin-right:8px}
 h2 small{margin-left:auto;color:var(--dim);font-weight:400}
 ul{list-style:none;margin:0;padding:6px 0}
-ul+ul{border-top:1px dashed var(--line)}
 li{padding:1px 10px;overflow-wrap:anywhere}
 li:hover{background:#142814}
 a{color:var(--green);text-decoration:none}
@@ -50,43 +51,122 @@ footer{padding:0 16px 24px;text-align:center;color:var(--dim)}
 footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}footer::after{animation:none}}
-</style>
-  </head>
+</style> </head>
   <body>
     <header>
       <h1>Bookmarks</h1>
-      <div class="bar">
-        <label>$ grep<input id="q" autocomplete="off" spellcheck="false" placeholder="filtrar...  ( / )"
+      <div class="bar"> <label>$ grep<input id="q" autocomplete="off" spellcheck="false"
 
-            aria-label="Filtrar favoritos" type="search"></label>
-        <nav>
-          <a target="_self" href="#main">Main</a>
-          <a target="_self" href="#misc">Misc</a>
-          <a target="_self" href="#temp">Temp</a>
-          <a target="_self" href="#law">Law</a>
-          <a target="_self" href="#cloud">Cloud</a>
-          <a target="_self" href="#tv-radio">TV/Radio</a>
-          <a target="_self" href="#videos">Videos</a>
-          <a target="_self" href="#games">Games</a>
-          <a target="_self" href="#jobs">Jobs</a>
-          <a target="_self" href="#mobile">Mobile</a></nav>
+            placeholder="filtrar...  ( / )" aria-label="Filtrar favoritos" type="search"></label>
+        <nav> <a target="_self" href="#main">Main</a> <a target="_self" href="#misc">Misc</a>
+          <a target="_self" href="#temp">Temp</a> <a target="_self" href="#law">Law</a>
+          <a target="_self" href="#cloud">Cloud</a> <a target="_self" href="#tv-radio">TV/Radio</a>
+          <a target="_self" href="#videos">Videos</a> <a target="_self" href="#cont">Cont</a>
+          <a target="_self" href="#games">Games</a> <a target="_self" href="#ai">AI</a></nav>
       </div>
     </header>
     <main>
       <section id="main">
-        <h2>Main <small>92</small></h2>
+        <h2>Main <small>32</small></h2>
         <ul>
-          <li><a href="https://artsandculture.google.com/">Arts and Culture<br>
-            </a></li>
-          <li><a href="http://www.ciberduvidas.com/">Ciberduvidas</a></li>
-          <li><a href="https://disqus.com/profile/login/">Disqus</a> <a href="https://discordapp.com/login">Discord</a><i></i><a
+          <li><a href="https://www.accuweather.com/pt">AccuWeather</a></li>
+          <li><a href="https://shadowlibraries.github.io/DirectDownloads/AnnasArchive/">Annas
+              Archive</a> <a href="https://annas-archive.gl/?r=7UY7Xmz">1</a>|<a
 
-              href="https://discord.me/">Me</a></li>
-          <li><a href="https://duckduckgo.com/">Duck</a> <a href="https://startpage.com/">Start</a>
-            <a href="http://www.bing.com/">Bing</a></li>
-          <li><a href="http://pt-pt.facebook.com/">Facebook</a> <a href="https://graph.facebook.com/a">Gr</a>
-            <a href="http://pt-br.facebook.com/feeds/page.php?id=000000000000000&amp;format=atom10">Rss</a></li>
-          <li><a href="http://cloud.feedly.com/#latest">Feedly</a></li>
+              href="https://annas-archive.pk/?r=7UY7Xmz">2</a>|<a href="https://annas-archive.gd/?r=7UY7Xmz">3</a></li>
+          <li><a href="https://www.bing.com/">Bing<br>
+            </a></li>
+          <li><a href="https://ciberduvidas.iscte-iul.pt/">Ciberduvidas<br>
+            </a></li>
+          <li><a class="b" href="https://www.cgd.pt/Particulares/">CGD<br>
+            </a></li>
+          <li><a href="https://duckduckgo.com/">DuckGo</a></li>
+          <li><a href="https://www.fnac.pt/">Fnac</a></li>
+          <li><a class="b" href="https://mail.google.com/mail/u/0/?hl=pt-PT">Gmail<br>
+            </a></li>
+          <li><a href="https://www.google.com/?gws_rd=ssl">Google</a> <a href="https://www.google.com/advanced_search">Advanced
+              Search<br>
+            </a></li>
+          <li><a href="https://books.google.pt/advanced_book_search">Google
+              Books<br>
+            </a></li>
+          <li><a href="https://mail.google.com/tasks/canvas">Google Calendar <br>
+            </a></li>
+          <li><a href="https://images.google.com/">Google Images</a></li>
+          <li><a href="https://www.google.pt/maps?hl=pt-PT&amp;tab=Tl">Google
+              Maps</a></li>
+          <li><a href="https://news.google.com/home?hl=pt-PT&amp;tab=wn&amp;gl=PT&amp;ceid=PT:pt-150">Google
+              News</a> <a href="https://news.google.com/home?hl=es-419&amp;gl=US&amp;ceid=US:es-419">ES</a>|<a
+
+              href="https://news.google.com/home?hl=fr&amp;gl=FR&amp;ceid=FR:fr">FR</a>|<a
+
+              href="https://news.google.com/home?hl=en-GB&amp;gl=GB&amp;ceid=GB:en">UK</a>|<a
+
+              href="https://news.google.com/home?hl=en-US&amp;gl=US&amp;ceid=US:en">US</a><span
+
+              class="b"></span><span class="b"></span><span class="b"></span></li>
+          <li><a href="https://tasks.google.com/tasks/">Google Tasks</a></li>
+          <li><a class="b" href="https://translate.google.pt/?hl=pt-PT&amp;sl=auto&amp;tl=pt&amp;op=translate">Google
+              Tradutor</a></li>
+          <li><a href="https://www.google.pt/search?q=*&amp;tbm=vid">Google
+              Videos</a></li>
+          <li><a href="https://www.infopedia.pt/">Infopedia</a></li>
+          <li><a href="https://www.instagram.com/accounts/login/">Instagram</a>
+            <a href="https://instavideodl.com/">Downloader</a><a href="https://www.instagram.com/accounts/login/">
+            </a></li>
+          <li><a class="b" href="https://www.ipma.pt/pt/otempo/prev.localidade.hora/index.jsp#Porto&amp;Porto">IPMA</a><span
+
+              class="b"> </span><span class="s"></span><span class="b"> </span><a
+
+              class="b" href="https://www.ipma.pt/pt/otempo/prev.localidade.hora/index.jsp#Lisboa&amp;Lisboa">Lisboa<br>
+            </a></li>
+          <li><a href="https://www.mbnet.pt/">MBNet</a></li>
+          <li><a href="https://www.microsoft.com/pt-pt/microsoft-365/onedrive">OneDrive<br>
+            </a></li>
+          <li><a href="https://www.outlook.com/">Outlook</a></li>
+          <li><a href="https://www.paypal.com/pt">Paypal</a></li>
+          <li><a href="https://play.google.com/store">PlayStore</a> <a href="https://security.google.com/settings/security/permissions">Apps</a></li>
+          <li><a class="b" href="https://dicionario.priberam.org/">Priberam</a></li>
+          <li><a class="b" href="https://www.shazam.com/pt">Shazam</a></li>
+          <li><a class="b" href="https://accounts.spotify.com/en/login/?_locale=en-PT">Spotify</a>
+            <a class="b" href="https://open.spotify.com/browse/featured">Player</a></li>
+          <li><a href="https://startpage.com/">Startpage</a></li>
+          <li><a href="https://web.whatsapp.com/">Whatsapp Web</a><span style="color: #33cc33;"><br>
+            </span></li>
+          <li><a class="b" href="https://pt.wikipedia.org/wiki/">Wikipedia</a> <a
+
+              class="b" href="https://en.wikipedia.org/wiki/Main_Page">EN</a>|<a
+
+              class="b" href="https://dumps.wikimedia.org/backup-index.html">Dump</a></li>
+          <li><a href="https://www.worten.pt/">Worten<br>
+            </a></li>
+          <li><a href="https://x.com/home">X/Twitter</a> <a href="https://twdownload.com/">Downloader</a></li>
+          <li><a class="b" href="https://www.youtube.com/?gl=BR&amp;hl=pt">YouTube</a>
+            <a class="b" href="https://music.youtube.com/">Music<br>
+            </a></li>
+        </ul>
+      </section>
+      <section id="misc">
+        <h2>Misc <small>38</small></h2>
+        <ul>
+          <li><a href="https://www.bertrand.pt/">Bertrand</a></li>
+          <li><a href="https://cachedpage.co/">Cached Page</a></li>
+          <li><a href="https://www.calendarr.com/portugal/">Calendarr</a></li>
+          <li><a href="https://chromewebstore.google.com/">Chrome Store</a></li>
+          <li><a href="https://www.online-convert.com/">Conversor</a> <a href="https://imagem.online-convert.com/pt/converter/svg-para-jpg">SVG<br>
+            </a></li>
+          <li><a class="b" href="https://www.cmjornal.pt/">Correio da Manhã</a></li>
+          <li><a href="https://www.cp.pt/">CP<br>
+            </a></li>
+          <li><a href="https://appserver2.ctt.pt/feapl_2/app/open/objectSearch/objectSearch.jspx">CTT</a>
+            <a href="https://www.ctt.pt/financas-e-pagamentos/portagens/metodos-de-pagamento/pagamento-mb.html">SCUT</a>
+            <a href="https://www.ctt.pt/financas-e-pagamentos/portagens/portagens-em-divida/index.html">DIV</a>
+            <a href="https://www.ctt.pt/fepme/app/open/paymentReference.jspx">MB</a></li>
+          <li><a class="b" href="https://www.dn.pt/">Diário de Notícias</a></li>
+          <li><a href="https://pt.euronews.com/">EuroNews<br>
+            </a></li>
+          <li><a class="b" href="https://expresso.pt/">Expresso</a></li>
+          <li><a href="https://pt-pt.facebook.com/">Facebook</a></li>
           <li><a href="http://www.thefreedictionary.com/">Free</a> <a href="http://sentence.yourdictionary.com/">Dict</a>
             <a href="http://www.macmillandictionary.com/">MM</a> <a href="https://dictionary.reverso.net/english-portuguese/">E</a><i></i><a
 
@@ -95,188 +175,86 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
               href="https://dictionary.reverso.net/francais-portugais/">F</a><span
 
               class="s">-</span><a href="http://context.reverso.net/traducao/">C</a></li>
-          <li><a href="https://plus.google.com/">G+</a> <a href="https://plus.google.com/u/0/photos/instantupload">IU</a></li>
-          <li><a href="https://mail.google.com/mail?hl=pt-BR">Gmail</a></li>
-          <li><a href="https://www.google.pt/?gws_rd=ssl">Google</a> <a href="https://cachedpage.co/">Cached</a><i></i><a
-
-              href="https://web.archive.org/">1</a><i></i><a href="http://archive.is/">2</a>
-            <a href="https://www.google.com/advanced_search">A</a></li>
-          <li><a href="https://mail.google.com/tasks/canvas">GTasks</a> <a href="https://books.google.pt/advanced_book_search">GBooks</a></li>
-          <li><a href="http://images.google.com/searchbyimage?image_url=">Images</a>
-            <a href="http://maps.google.pt/maps?hl=pt-PT&amp;tab=Tl">Maps</a> <a
-
-              href="https://pt.foursquare.com/">4SQ</a></li>
-          <li><a href="https://www.instagram.com/accounts/login/?hl=pt&amp;source=auth_switcher">Instagram</a>
-            <a href="https://www.dinsta.com/">Down</a><i></i><a href="http://insta-downloader.net/">2</a><i></i><a
-
-              href="https://www.instawload.com/">3</a></li>
-          <li><a class="b" href="http://www.ipma.pt/pt/otempo/prev.localidade.hora/index.jsp#Porto&amp;Porto">Meteo</a><span
-
-              class="s">-</span><a class="b" href="https://www.ipma.pt/pt/otempo/prev.localidade.hora/index.jsp#Lisboa&amp;Lisboa">L</a>
-            <a class="b" href="http://www.accuweather.com/pt/pt/porto/275317/weather-forecast/275317">AccuW</a>
-            <a class="b" href="http://www.timeanddate.com/weather/portugal/porto">TD</a>
-            <a class="b" href="https://www.nayuki.io/res/full-screen-clock-javascript/full-screen-clock-24hr-with-seconds.html">C</a></li>
-          <li><a href="https://play.google.com/music/listen">Music</a> <a href="https://www.google.pt/search?q=*&amp;tbm=vid">Videos</a></li>
-          <li><a class="b" href="http://news.google.co.uk/">News</a> <a class="b"
-
-              href="https://news.google.com/?ned=us">US</a> <a class="b" href="https://news.google.com/?hl=es-419&amp;gl=US&amp;ceid=US%3Aes-419">S</a>
-            <a class="b" href="https://news.google.com/?hl=fr&amp;gl=FR&amp;ceid=FR%3Afr">F</a>
-            <a class="b" href="http://www.theportugalnews.com/">PN</a> <a class="b"
-
-              href="http://news.google.pt/nwshp?hl=pt-PT&amp;tab=wn">PT</a></li>
-          <li><a href="https://play.google.com/store">PlayStore</a> <a href="https://security.google.com/settings/security/permissions">MyApps</a></li>
-          <li><a href="https://getpocket.com/login?">Pocket</a></li>
-          <li><a class="b" href="http://www.priberam.pt/dlpo/">Priberam</a> <a
-
-              class="b" href="http://www.infopedia.pt/">Infopedia</a></li>
-          <li><a href="https://www.shazam.com/pt">Shazam</a> <a href="https://www.midomi.com/">Midomi</a></li>
-          <li><a href="https://accounts.spotify.com/en/login/?_locale=en-PT">Spotify</a>
-            <a href="https://open.spotify.com/browse/featured">Player</a></li>
-          <li><a href="https://chrome.google.com/webstore/category/apps">Store
-              Chrome</a> <span class="s">-</span><a href="http://chromium.woolyss.com/">ium</a></li>
-          <li><a class="b" href="http://translate.google.pt/?hl=pt-PT&amp;tab=wT#auto%7Cpt%7C">Translate</a>
-            <a class="b" href="https://translate.google.com/translate?sl=auto&amp;tl=pt&amp;u=">Page</a></li>
-          <li><a href="https://twitter.com/">Twitter</a> <a href="https://twdownload.com/">Gi</a><i></i><a
-
-              href="https://www.downloadtwittervideo.com/pt/TwitterGif.php">f</a>
-            <a href="https://twitrss.me/">RSS</a> <a href="https://twitrss.me/twitter_user_to_rss/?user=">?</a></li>
-          <li><a class="b" href="https://web.whatsapp.com/">Whatsapp</a> <a class="b"
-
-              href="https://www.whatsapp.com/android/">Apk</a></li>
-          <li><a class="b" href="http://pt.wikipedia.org/">Wikipedia</a> <a class="b"
-
-              href="https://en.wikipedia.org/wiki/Main_Page">E</a> <a class="b"
-
-              href="http://dumps.wikimedia.org/backup-index.html">Dump</a><span
-
-              class="s">-</span><a class="b" href="https://docs.google.com/spreadsheets/d/1lWXdwy3OIfZ1Ob2cQR707OMHSva3khTcAXZE9MK9ad8/edit#gid=598202886">K</a></li>
-          <li><a class="b" href="http://www.youtube.com/?gl=BR&amp;hl=pt">YouTube</a>
-            <a class="b" href="https://music.youtube.com/">Music</a> <a class="b"
-
-              href="https://www.deezer.com/pt/">Dee</a></li>
-          <li><a href="https://www.youtube.com/user/DrunkenPeasants">YTDP</a><i></i><a
-
-              href="https://www.youtube.com/channel/UCsmh3wgj9eMm0gEzeUaSqTQ">2</a>
-            <a href="https://www.youtube.com/channel/UCyw-dKAgBETVn5U9mF-7ORQ">B</a><i></i><a
-
-              href="https://m.twitch.tv/drunkenbenpai">2</a> <a href="https://www.youtube.com/user/TheAmazingAtheist">AA</a>
-            <a href="https://www.youtube.com/user/TheAtheistExperience">AE</a> <a
-
-              href="https://www.youtube.com/channel/UCry4eIS1_98ZxFO0geP7xJw">MD</a></li>
-          <li><a href="https://www.youtube.com/channel/UC4R8DWoMoI7CAwX8_LjQHig">YTLive</a>
-            <a href="https://www.youtube.com/results?q=documentary&amp;sp=EgQIBBgC">Doc</a><i></i><a
-
-              href="https://www.youtube.com/results?sp=EgQIBBgC&amp;q=document%C3%A1rio">PT</a>
-            <a href="http://youtubetime.com/">Time</a></li>
-          <li><a href="https://www.youtube.com/user/portadosfundos/videos?shelf_id=1&amp;view=0&amp;sort=dd">YTPF</a>
-            <a href="https://www.youtube.com/user/DarkMatter2525">DM</a> <a href="https://www.youtube.com/user/SecularTalk">ST</a>
-            <a href="https://www.youtube.com/user/TheBibleReloaded">BR</a> <a href="https://www.youtube.com/channel/UC-ElvDDr3kszDmKVgvr_BtA">NS</a></li>
-        </ul>
-      </section>
-      <section id="misc">
-        <h2>Misc <small>95</small></h2>
-        <ul>
-          <li><a href="http://alternativeto.net/">AlternativeTo</a> <a href="https://www.dllme.com/">Dll</a></li>
-          <li><a href="https://shadowlibraries.github.io/DirectDownloads/AnnasArchive/">Annas
-              Archive</a> <a href="https://annas-archive.gl/?r=7UY7Xmz">1</a> <a
-
-              href="https://annas-archive.pk/?r=7UY7Xmz">2</a> <a href="https://annas-archive.gd/?r=7UY7Xmz">3</a></li>
-          <li><a href="http://www.baixaki.com.br/">Baixaki</a> <a href="http://download.cnet.com/windows/">Cnet</a>
-            <a href="http://links.twibright.com/download/binaries/win32/">L2</a>
-            <a href="https://codecguide.com/download_kl_old.htm">C</a></li>
-          <li><a class="b" href="https://www.cgd.pt/Pages/Default.aspx">CGD</a></li>
-          <li><a href="http://www.cnn.com/">CNN</a> <a href="http://www.bbc.com/news">BBC</a>
-            <a href="http://pt.euronews.com/">EN</a> <a href="http://elpais.com/">ES</a>
-            <a href="http://www.lefigaro.fr/">FR</a></li>
-          <li><a href="http://www.online-convert.com/">Conversor</a> <a href="https://imagem.online-convert.com/pt/converter/svg-para-jpg">SVG</a></li>
-          <li><a href="http://www.cp.pt/">CP</a> <a href="http://www.metrodoporto.pt/">Metro</a>
-            <a href="http://www.rede-expressos.pt/default.aspx">EX</a> <a href="http://www.rodonorte.pt/">RN</a></li>
-          <li><a href="http://www.ctt.pt/feapl_2/app/open/tools.jspx?tool=0">CTT</a>
-            <a href="https://www.ctt.pt/financas-e-pagamentos/portagens/metodos-de-pagamento/pagamento-mb.html">SCUT</a>
-            <a href="https://www.ctt.pt/financas-e-pagamentos/portagens/portagens-em-divida/index.html">DIV</a>
-            <a href="https://www.ctt.pt/fepme/app/open/paymentReference.jspx">MB</a></li>
-          <li><a class="b" href="http://www.dn.pt/">DN</a> <a class="b" href="http://www.jn.pt/paginainicial/">JN</a><span
-
-              class="s">-</span><a class="b" href="https://www.jn.pt/local/noticias/porto/porto.html">P</a>
-            <a class="b" href="http://www.cmjornal.xl.pt/">CM</a> <a class="b"
-
-              href="http://sol.pt/">Sol</a> <a class="b" href="http://visao.sapo.pt/">V</a><span
-
-              class="s">-</span><a class="b" href="http://visao.sapo.pt/opiniao/historias-portuenses">P</a></li>
-          <li><a href="http://www.agencia.ecclesia.pt/portal/">Eccl</a> <a href="http://w2.vatican.va/content/vatican/pt.html">SS</a>
-            <a href="https://www.vaticannews.va/pt.html">VN</a> <a href="https://www.acidigital.com/">ACI</a>
-            <a href="http://www.snpcultura.org/">PC</a></li>
-          <li><a class="b" href="https://expresso.pt/">Exp</a> <a class="b" href="http://www.publico.pt/">Pub</a>
-            <a class="b" href="http://www.ionline.pt/">i</a> <a class="b" href="http://observador.pt/">Obs</a><span
-
-              class="s">-</span><a class="b" href="http://observador.pt/seccao/sociedade/religiao/igreja-catolica-religiao/">R</a><i></i><a
-
-              class="b" href="http://observador.pt/seccao/sociedade/religiao/cristianismo/catolicismo/">C</a><i></i><a
-
-              class="b" href="https://observador.pt/opiniao/autor/pgnapa/">P</a></li>
           <li><a class="b" href="http://www.itinerarium.net/wizard.aspx">Itiner</a>
             <a class="b" href="http://www.stcp.pt/pt/viajar/">STCP</a> <a class="b"
 
               href="http://www.stcp.pt/pt/viajar/linhas/">LN</a> <a class="b" href="https://moovitapp.com/">Mov</a></li>
-          <li><a href="http://pt.linkedin.com/">LinkedIn</a></li>
-          <li><a href="https://www.mbnet.pt/">MBNet</a></li>
+          <li><a class="b" href="https://www.jn.pt/">Jornal de Notícias</a> </li>
+          <li><a class="b" href="https://virusscan.jotti.org/pt-br">Jotti</a></li>
+          <li><a href="http://www.metrodoporto.pt/">Metro</a></li>
           <li><a href="http://www.msn.com/pt-pt">MSN</a> <a href="http://www.msn.com/pt-br">BR</a>
             <a href="https://www.estadao.com.br/">ES</a> <a href="https://www.folha.uol.com.br/">FSP</a>
             <a href="https://g1.globo.com/">G1</a></li>
+          <li><a href="http://192.168.1.1/">NOS Router</a> <a href="https://nosnet.pt/login">NET</a></li>
+          <li><a class="b" href="http://observador.pt/">Observador</a><span class="s"></span></li>
           <li><a href="https://outline.com/">Outline</a></li>
-          <li><a href="https://www.outlook.com/">Outlook</a> <a href="https://onedrive.live.com/">OneDrive</a></li>
-          <li><a href="https://www.paypal.com/pt">Paypal</a></li>
           <li><a href="https://www.printfriendly.com/">PDF</a> <a href="https://www.web2pdfconvert.com/">Web</a>
             <a href="https://pdfmyurl.com/">Url</a></li>
-          <li><a href="https://sapo.pt/noticias/jornais/nacional">Sapo Jornais</a></li>
+          <li><a href="https://getpocket.com/login?">Pocket</a></li>
           <li><a href="https://poligrafo.sapo.pt/">Poligrafo</a></li>
-          <li><a href="http://www.viva-porto.pt/Agenda-Cultural/">PortoV</a> <a
-
-              href="http://iporto.amp.pt/">i</a><i></i><a href="http://www.viralagenda.com/pt/porto">V</a>
-            <a href="http://www.porto.pt/">CMP</a><span class="s">-</span><a href="http://www.cm-porto.pt/cultura/">C</a><i></i><a
-
-              href="http://visitasvirtuais.cm-porto.pt/">V</a><i></i><a href="http://bibliotecas.cm-porto.pt/">B</a></li>
-          <li><a href="http://portugaldelesales.pt/">Portugal</a> <a href="http://7maravilhas.pt/">7M</a>
-            <a href="http://www.evasoes.pt/">E</a> <a href="http://www.patrimoniocultural.gov.pt/pt/news/">PC</a></li>
+          <li><a href="https://www.porto.pt/pt">Porto.</a> <a href="https://bibliotecas.cm-porto.pt/">Bibliotecas<br>
+            </a></li>
           <li><a class="b" href="http://pplware.sapo.pt/">Pplware</a></li>
+          <li><a class="b" href="http://www.publico.pt/">Publico</a></li>
+          <li><a href="https://rede-expressos.pt/">Rede Expressos</a></li>
           <li><a href="https://www.reddit.com/">Reddit</a> <a href="http://www.reddit.com/r/portugal/.rss">RSS</a>
             <a href="https://www.reddit.com/r/portugal/">PT</a> <a href="https://kiwiirc.com/client/irc.snoonet.org/portugal/">IRC</a></li>
+          <li><a href="https://sapo.pt/noticias/jornais/nacional">Sapo Jornais</a></li>
+          <li><a href="https://www.scribd.com/">Scribd</a></li>
+          <li><a href="https://www.slideshare.net/">Slideshare</a></li>
+          <li><a class="b" href="http://sol.pt/">Sol</a></li>
           <li><a href="https://sourceforge.net/directory/windows/">SourceForge</a></li>
           <li><a href="http://www.nos.pt/particulares/internet/internet-fixa/Paginas/teste-de-velocidades.aspx">SpeedTest</a>
             <a href="http://speedmeter.fccn.pt/">S</a> <a href="http://www.bandwidthplace.com/">B</a>
             <a href="http://testmy.net/">T</a> <a href="https://fast.com/pt/">F</a></li>
-          <li><a href="http://www.timeanddate.com/worldclock/">Time</a> <a href="http://www.worldtimeserver.com/current_time_in_PT.aspx">WTS</a>
-            <a href="https://www.calendarr.com/portugal/">Calendar</a></li>
-          <li><a href="https://www.jogossantacasa.pt/web/SCCartazResult/totolotoNew">Toto</a>
-            <a href="https://www.jogossantacasa.pt/web/SCCartazResult/">EuroM</a></li>
-          <li><a href="http://192.168.1.220/">WL-330gE</a></li>
-          <li><a href="http://192.168.1.1/">ZON HUB</a> <a href="https://aminhanet.nos.pt/">AMN</a></li>
+          <li><a href="http://www.timeanddate.com/worldclock/">Time&amp;Date</a>
+            <a href="http://www.worldtimeserver.com/current_time_in_PT.aspx">World
+              Server</a> </li>
+          <li><a href="https://www.jogossantacasa.pt/web/SCCartazResult/totolotoNew">Totoloto</a>
+            <a href="https://www.jogossantacasa.pt/web/SCCartazResult/">EuroMilhoes</a></li>
+          <li><a href="http://www.viralagenda.com/pt/porto">ViralAgenda</a></li>
+          <li><a href="https://visao.pt/">Visão</a></li>
+          <li><a href="https://viva-porto.pt/Agenda-Cultural/">VivaPorto</a> <a
+
+              href="https://iporto.amp.pt/">iPorto<br>
+            </a></li>
+          <li><a href="https://cachedpage.co/"></a><a href="https://web.archive.org/">WebArchive</a></li>
+          <li><a href="https://www.wook.pt/">Wook</a></li>
         </ul>
       </section>
       <section id="temp">
-        <h2>Temp <small>111</small></h2>
+        <h2>Temp <small>35</small></h2>
         <ul>
+          <li><a href="http://alternativeto.net/">AlternativeTo</a></li>
           <li><a class="b" href="https://www.apk4fun.com/?s=">APK4</a> <a class="b"
 
               href="https://apkpure.com/">Pure</a> <a class="b" href="https://apk-s.com/">S</a>
             <a class="b" href="https://dlandroid.com/home/">DL</a> <a class="b"
 
               href="http://www.xda-developers.com/">XDA</a></li>
+          <li><a href="http://archive.is/">Archive Is</a></li>
           <li><a href="http://www.4shared.com/">4Shared</a> <a href="http://www.tinyupload.com/">Tiny</a>
             <a href="https://uploadfiles.io/">Upl</a></li>
           <li><a class="b" href="http://www.amazon.com/">Amazon</a> <a class="b"
 
               href="http://www.ebay.com/">Ebay</a> <a class="b" href="http://mesg.ebay.com/mesgweb/ViewMessages/0/All">Msg</a></li>
           <li><a href="https://archive.org/index.php">Archiveorg</a></li>
-          <li><a href="http://www.bertrand.pt/">Bertrand</a> <a href="http://www.wook.pt/">Wook</a></li>
+          <li><a href="https://artsandculture.google.com/">Arts and Culture</a></li>
+          <li><a href="http://www.baixaki.com.br/">Baixaki</a></li>
+          <li><a href="http://www.bbc.com/news">BBC</a></li>
           <li><a href="https://badoo.com/search">B</a><i></i><a href="https://m.badoo.com/pt/people-nearby">M</a>
             <a href="https://touch.meetme.com/#meet">MM</a> <a href="https://www.wnmlive.com/">NB</a>
             <a href="https://www.okcupid.com/home">OC</a> <a href="http://www.skout.com/buzz">SK</a>
             <a href="https://waplog.com/panel/login?">WL</a></li>
           <li><a href="https://chatgpt.com/">CGTP</a> <a href="https://www.perplexity.ai/">Perpx</a>
             <a href="https://claude.ai/">Cld</a> <a href="https://gemini.google.com/app">Gem</a></li>
+          <li><a href="https://download.cnet.com/windows/">Cnet<br>
+            </a></li>
           <li><a href="http://www.colorschemer.com/online.html">ColorS</a> <a href="https://www.hexcolortool.com/">Hex</a>
             <a href="http://www.color-hex.com/">#</a> <a href="http://www.iconarchive.com/">Ico</a></li>
+          <li><a href="https://discord.com/login">Discord</a> <a href="https://discord.me/">ExploreMe</a></li>
+          <li><a href="https://www.dllme.com/">DllMe<br>
+            </a></li>
           <li><a href="http://issuu.pdf-downloader.com/">DownISSUU</a> <a href="https://www.scrdownloader.com/">SBD</a>
             <a href="https://slidesharedownloader.ngelmat.net/">SS</a></li>
           <li><a href="http://www.sadabandeira.com/">Farm</a> <a href="http://farmacias.saude.sapo.pt/index.php">Serv</a>
@@ -286,10 +264,10 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
             <a href="https://standaloneinstaller.com/online-tools/crx-downloader">X</a><i></i><a
 
               href="https://standaloneinstaller.com/online-tools/xpi-downloader">PI</a></li>
+          <li><a href="https://www.filehorse.com/">FileHorse</a></li>
           <li><a href="http://www.flickr.com/explore/">Flickr</a> <a href="http://picasaweb.google.com/">Picasa</a>
             <a href="https://www.tineye.com/">Eye</a></li>
           <li><a href="https://flipboard.com/signin">Flipboard</a></li>
-          <li><a href="http://www.fnac.pt/">Fnac</a> <a href="https://www.worten.pt/">Worten</a></li>
           <li><a href="https://www.fon.com/pt/getaccess/surfTheWeb">FON</a> <a
 
               href="http://corp.fon.com/pt/login/">Login</a> <a href="https://captiveportal.nos.pt/">Portal</a></li>
@@ -301,12 +279,10 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
 
               href="http://www.ptnet.org/chat">net</a> <a href="http://bla.aeiou.pt/">Bla</a>
             <a href="http://www.icq-chat.com/chat-rooms/">ICQ</a></li>
-          <li><a class="b" href="http://virusscan.jotti.org/pt-br">Jotti</a> <a
-
-              class="b" href="http://quickscan.bitdefender.com/">BitDef</a> <a
-
-              class="b" href="https://www.google.com/webmasters/tools/spamreport">Spam</a></li>
+          <li><a href="https://pt.linkedin.com/">LinkedIn<br>
+            </a></li>
           <li><a href="http://www.kunstderfuge.com/">MID</a> <a href="http://en.scorser.com/D/Sheet+music.html">Sheet</a></li>
+          <li><a href="https://www.midomi.com/">Midomi</a></li>
           <li><a href="http://darkmp3.su/">MP</a><i></i><a href="https://rilds.com/">3</a>
             <a href="http://mp3vk.co/">D</a><i></i><a href="http://mp3cc.biz/">o</a><i></i><a
 
@@ -317,25 +293,22 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
               href="http://novteh.biz/">a</a><i></i><a href="http://elhaemusic.com/">d</a><i></i><a
 
               href="https://mp3.pm/">s</a></li>
-          <li><a href="https://en.uptodown.com/windows">Old</a> <a href="http://www.oldversion.com/">Versions</a>
-            <a href="https://www.filehorse.com/">Exe</a></li>
+          <li><a href="https://www.oldversion.com/">OldVersion</a></li>
           <li><a href="http://tools.otherchin.com/opml">OPML</a> <a href="http://page2rss.com/">Page2RSS</a></li>
+          <li><a class="b" href="http://www.theportugalnews.com/">PN</a></li>
+          <li><a href="http://portugaldelesales.pt/">Portugal</a>&nbsp; <a href="http://www.evasoes.pt/">E</a>
+            <a href="http://www.patrimoniocultural.gov.pt/pt/news/">PC</a></li>
           <li><a href="http://spys.one/free-proxy-list/">Proxy</a> <a href="https://www.proxynova.com/proxy-server-list/">Nova</a>
             <a href="http://proxylist.hidemyass.com/">HMA</a></li>
           <li><a href="http://goqr.me/">QRCode</a> <a href="https://www.the-qrcode-generator.com/">Maker</a>
             <a href="https://www.the-qrcode-generator.com/scan">Scan</a></li>
-          <li><a href="https://www.skepticsannotatedbible.com/index.htm">SAB</a>
-            <a href="https://www.bibliacatolica.com.br/">AM</a> <a href="https://www.bibliaonline.com.br/">B</a><i></i><a
-
-              href="https://www.bibliaonline.com.br/vc/index">O</a><i></i><a href="https://www.bibliaonline.com.br/vc/busca?q=">p</a>
-            <a href="https://www.bibliacatolica.com.br/">BC</a> <a href="https://www.kingjamesbibleonline.org/">K</a><i></i><a
-
-              href="https://www.biblegateway.com/versions/King-James-Version-KJV-Bible/#booklist">J</a></li>
-          <li><a href="http://www.scribd.com/">Scribd</a> <a href="http://www.slideshare.net/">Slideshare</a></li>
+          <li><a class="b" href="http://www.timeanddate.com/weather/portugal/porto">TD</a>
+          </li>
           <li><a href="http://www.ted.com/">Ted</a> <a href="https://www.coursera.org/">Coursera</a></li>
           <li><a href="https://www.textise.net/">Textise</a> <a href="http://www.textreverse.com/">Reverse</a></li>
           <li><a href="https://torrentz2.eu/">Torrents</a> <a href="https://monova.to/">Monova</a>
             <a href="https://thepiratebay.org/">P</a><i></i><a href="https://thepirate-bay.org/">B</a></li>
+          <li><a href="https://en.uptodown.com/windows">Uptodown</a></li>
           <li><a href="http://www.veduca.com.br/">Veduca</a> <a href="http://www.veduca.com.br/login">Log</a>
             <a href="https://learndigital.withgoogle.com/atelierdigitalportugal/courses">ADG</a></li>
           <li><a href="http://www.vpngate.net/en/">VPNGate</a> <a href="https://freevpn.me/accounts/">Free</a>
@@ -343,36 +316,34 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
         </ul>
       </section>
       <section id="law">
-        <h2>Law <small>73</small></h2>
+        <h2>Law <small>34</small></h2>
         <ul>
           <li><a href="http://www.advocatus.pt/">Advocatus</a> <a href="https://eco.sapo.pt/advocatus/">Eco</a>
             <a href="http://www.vidaeconomica.pt/vida-judiciaria-0">VE</a></li>
-          <li><a class="b" href="https://www.portaldasfinancas.gov.pt/pt/home.action">AT/DGCI</a>
-            <a class="b" href="https://irs.portaldasfinancas.gov.pt/recibos/">RE/FR</a></li>
-          <li><a href="http://bdjur.almedina.net/legis.php">BDJUR</a></li>
+          <li><a class="b" href="https://www.portaldasfinancas.gov.pt/">AT/Financas</a></li>
+          <li><a href="http://bdjur.almedina.net/index.php">BDJUR</a></li>
+          <li><a class="b" href="https://www.bep.gov.pt/">BEP</a> <a class="b"
+
+              href="https://www.sgu.gov.pt/v3/login.aspx">LOGIN</a></li>
           <li><a class="b" href="http://www.citius.mj.pt/portal/">Citius</a> <a
 
               class="b" href="https://citius.tribunaisnet.mj.pt/habilus/myhabilus/Login.aspx">LOG</a>
             <a class="b" href="http://www.citius.mj.pt/portal/consultas/ConsultasDistribuicao.aspx">PP</a>
             <a class="b" href="https://www.taf.mj.pt/">TAF</a></li>
-          <li><a href="http://static.publico.pt/consultorios/">Consultorio Pub</a></li>
           <li><a href="http://www.consumidor.pt/">Consumo</a> <a href="http://www.portaldahabitacao.pt/">Habit</a></li>
           <li><a href="http://cpas.org.pt/">CPAS</a> <a href="https://www.cpas.org.pt/Login.aspx?">PB</a></li>
           <li><a href="http://www.dgsi.pt/">DGSI/IGFEJ</a> <a href="http://www.dgsi.pt/jtrp.nsf?OpenDatabase">RP</a></li>
+          <li><a href="https://dgaj.justica.gov.pt/">DGAJ</a></li>
           <li><a href="https://www.direitoemdia.pt/">DD</a><span class="s">-</span><a
 
               href="https://www.direitoemdia.pt/magazine/list/multimedia_content">M</a>
             <a href="https://crlisboa.org/wp/video/">CRL</a><span class="s">-</span><a
 
               href="https://www.youtube.com/user/cdlisboa2009/">YTL</a> <a href="https://www.youtube.com/channel/UC2a9WwtdrkmkyX7mIfxQb8A">YTB</a></li>
-          <li><a class="b" href="http://www.dre.pt/">DRE</a> <a class="b" href="https://dre.pt/web/guest/home/-/dre/calendar/normal/I">I</a>
-            <a class="b" href="https://dre.pt/web/guest/home/-/dre/calendar/normal/II">II</a>
-            <a class="b" href="https://dre.pt/web/guest/legislacao-consolidada">Leg</a>
-            <a class="b" href="https://dre.pt/emissores-jurisprudencia">Jur</a></li>
-          <li><a href="http://www.direitosedeveres.pt">Direitos&amp;Deveres</a></li>
-          <li><a href="https://justica.gov.pt/Servicos/Custas-processuais/DUC-Documento-Unico-de-Cobranca">DUC</a></li>
-          <li><a href="https://faturas.portaldasfinancas.gov.pt/painelAdquirente.action">E-factura</a>
-            <a href="https://faturas.portaldasfinancas.gov.pt/home.action">Novo</a></li>
+          <li><a class="b" href="https://diariodarepublica.pt/">DRE</a></li>
+          <li><a href="https://servicos.tribunais.org.pt/servicos/CustasProcessuais/DUC-Documento-Unico-de-Cobranca">DUC</a></li>
+          <li><a href="https://faturas.portaldasfinancas.gov.pt/home.action">E-Fatura</a></li>
+          <li><a href="https://irs.portaldasfinancas.gov.pt/recibos/">Faturas-Recibo</a></li>
           <li><a href="http://www.sfj.pt/">FJ</a> <a href="http://www.ofijus.net/">POJ</a>
             <a href="http://www.soj.pt/">SOJ</a></li>
           <li><a href="https://www.portugal.gov.pt/">Gov</a><span class="s">-</span><a
@@ -382,18 +353,21 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
               class="s">-</span><a href="https://formacao.mne.pt/login/index.php">F</a><i></i><a
 
               href="https://webmail.mne.pt/owa/">M</a> <a href="http://www.parlamento.pt/ActividadeParlamentar/">AR</a></li>
+          <li><a href="https://www.homepagejuridica.pt/">HomepageJuridica</a></li>
+          <li><a href="https://iefponline.iefp.pt/">IEFP</a></li>
           <li><a href="http://www.imtt.pt/matriculascanceladas/matriculas.asp">IMTT</a>
             <a href="https://www.automovelonline.mj.pt/">Auto</a></li>
-          <li><a href="http://www.inverbis.pt/">In Verbis</a> <a href="http://www.verbojuridico.com/">VJ</a>
-            <a href="https://www.homepagejuridica.pt/">HJ</a></li>
+          <li><a href="http://www.inverbis.pt/">InVerbis</a>|<a href="http://www.verbojuridico.com/">VerboJuridico</a></li>
           <li><a href="https://www.inventarios.pt/">Inventarios</a></li>
-          <li><a href="http://www.justicatv.com/">Justica TV</a></li>
-          <li><a href="https://www.livroreclamacoes.pt/inicio">Livro Amarelo</a></li>
+          <li><a href="https://www.justicatv.com/">Justica TV</a></li>
+          <li><a href="https://www.livroreclamacoes.pt/">Livro de Reclamacoes</a></li>
           <li><a href="http://www.portaldocidadao.pt/portal/pt/lojacidadao/">Loja
               Cid</a> <a href="https://www.portaldocidadao.pt/">Portal</a></li>
-          <li><a href="http://www.dgaj.mj.pt/DGAJ/sections/home">MJ</a> <a href="http://publicacoes.mj.pt/Pesquisa.aspx">Publicacoes</a></li>
+          <li><a href="http://publicacoes.mj.pt/Pesquisa.aspx">Publicacoes</a></li>
           <li><a href="http://www.smmp.pt/">MP</a> <a href="http://solicitador.net/">SOL</a>
             <a href="http://www.notarios.pt/">NOT</a></li>
+          <li><a class="b" href="https://www.net-empregos.com/pesquisa-empregos.asp?chaves=&amp;cidade=&amp;categoria=0&amp;zona=2&amp;tipo=0">NetEmpregos</a>
+            <a class="b" href="https://www.net-empregos.com/pesquisa-empregos.asp?chaves=&amp;cidade=&amp;categoria=44&amp;zona=2&amp;tipo=0">Direito</a></li>
           <li><a class="b" href="http://www.oa.pt/default.aspx">OA</a><span class="s">-</span><a
 
               class="b" href="https://oadireta.oa.pt/">D</a> <a class="b" href="https://www.oa.pt/AreaReservada/">Login</a>
@@ -403,9 +377,11 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
 
               class="b" href="http://www.oa.pt/CD/Conteudos/Artigos/lista_artigos.aspx?sidc=31690&amp;idc=519&amp;idsc=75962">C</a></li>
           <li><a href="http://www.pgdlisboa.pt/leis/lei_main.php">PGDL</a> <a href="https://www.pgdporto.pt/">PGDP</a></li>
-          <li><a href="http://www.portalforense.com/">Portal Forense</a> <a href="http://www.lawrei.eu/mranewsletter/">MRA</a></li>
           <li><a href="https://signius.tribunais.org.pt/download/index.html">Signius</a></li>
-          <li><a href="https://webmail.mne.pt/owa/">SS</a></li>
+          <li><a href="https://www.seg-social.pt/">Seguranca Social Direta</a><a
+
+              href="https://webmail.mne.pt/owa/"><br>
+            </a></li>
           <li><a href="https://tribunais.org.pt/">Tribunais</a></li>
           <li><a href="https://europa.eu/european-union/index_pt">UE</a> <a href="https://eurocid.mne.gov.pt/">EC</a><span
 
@@ -414,11 +390,9 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
         </ul>
       </section>
       <section id="cloud">
-        <h2>Cloud <small>64</small></h2>
+        <h2>Cloud <small>26</small></h2>
         <ul>
-          <li><a class="b" href="https://www.dropbox.com/">Dropbox</a> <a class="b"
-
-              href="https://www.dropbox.com/home/Public">Pub</a></li>
+          <li><a class="b" href="https://www.dropbox.com/">Dropbox</a></li>
           <li><a href="https://drivenotepad.github.io/app/?state=%7B%22action%22:%22open%22,%22ids%22:%5B%220B7Eft3zLgX5JRTFBX2FBdEstdTQ%22%5D%7D">E</a>
             <a href="https://drivenotepad.github.io/app/?state=%7B%22action%22:%22open%22,%22ids%22:%5B%220B7Eft3zLgX5JMHFXaVA5QUpXNVU%22%5D%7D">EE</a>
             <a href="https://drivenotepad.github.io/app/?state=%7B%22action%22:%22open%22,%22ids%22:%5B%220B7Eft3zLgX5JVGJpV0RIRDZzcFk%22%5D%7D">P</a>
@@ -426,73 +400,41 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
             <a href="https://drivenotepad.github.io/app/?state=%7B%22action%22:%22open%22,%22ids%22:%5B%220B7Eft3zLgX5JNVc0QlBYMVZKTWM%22%5D%7D">S</a>
             <a href="https://drivenotepad.github.io/app/?state=%7B%22action%22:%22open%22,%22ids%22:%5B%220B7Eft3zLgX5JOHUyX25PaVM2RDg%22%5D%7D">F</a>
             <a href="https://drivenotepad.github.io/app/?state=%7B%22action%22:%22open%22,%22ids%22:%5B%220B7Eft3zLgX5JQVU3WHVLLWZ3ZWc%22%5D%7D">L</a></li>
-          <li><a class="b" href="https://drive.google.com/getstarted">GDrive</a>
-            <a class="b" href="https://drive.google.com/folderview?id=0B7Eft3zLgX5JQmNSME9mOFFoRXM">Pub</a>
-            <a class="b" href="https://drive.google.com/drive/folders/0B7Eft3zLgX5JQWFSNkJLalI2Qkk">S</a>
-            <a class="b" href="https://drivenotepad.appspot.com/app?state=%7B%22ids%22:%5B%220B7Eft3zLgX5JdlQ4eUFTeGhOMUE%22%5D,%22action%22:%22open%22,%22userId%22:%22112188800697758741466%22%7D">N</a></li>
-          <li><a href="https://github.com/login">GitHub</a> <a href="https://supabase.com/dashboard">Supabase</a></li>
-          <li><a href="https://www.kaggle.com/account/login">Kaggle</a></li>
-          <li><a href="https://onedrive.live.com/">OneDrive</a></li>
-          <li><a href="https://www.sendspace.com/">SendSpace</a> <a href="https://www.dropsend.com/">Drop</a></li>
-          <li><a href="https://login.ubuntu.com/">Ubuntu One</a></li>
-          <li><a href="https://www.wetransfer.com/">WeTransfer</a></li>
-        </ul>
-        <ul>
-          <li><a href="http://192.168.1.x:8080/">FileTransfer</a></li>
-          <li><a href="ftp://192.168.1.24:2001/">FTPB</a><i></i><a href="ftp://192.168.1.25:2001/">T</a><i></i><a
-
-              href="ftp://192.168.1.26:2001/">H</a> <a href="http://192.168.1.25:12345/">HTTPS</a></li>
-          <li><a href="https://accounts.logme.in/login.aspx?">LogMeIn</a> <a href="http://User:321321@192.168.1.5:8000/">Shut</a><i></i><a
-
-              href="http://User:321321@192.168.1.5:8000/?action=System.Shutdown">down</a></li>
-        </ul>
-        <ul>
+          <li><a class="b" href="https://drive.google.com/getstarted">GDrive</a></li>
+          <li><a href="https://github.com/login">GitHub</a></li>
+          <li><a href="https://goo.gl/">Goo.gl</a></li>
           <li><a class="b" href="http://hideme.be/">HideMe</a> <a class="b" href="https://www.kproxy.com/">KProxy</a></li>
-          <li><a href="http://escreverdireito.no-ip.org:8080/">HTTP1</a><i></i><a
-
-              href="http://ricardovitorino.no-ip.org:8080/">2</a><i></i><a href="http://avariado.no-ip.org/">3</a>
-            <a href="http://192.168.1.x:12345/">L</a><i></i><a href="http://localhost:12345/">H</a>
-            <a href="ftp://admin:1a2b3c@escreverdireito.no-ip.org/">FTP1</a><i></i><a
-
-              href="ftp://clientes:ed123@escreverdireito.no-ip.org/">2</a><i></i><a
-
-              href="ftp://colaboradores:edabc@escreverdireito.no-ip.org/">3</a></li>
           <li><a href="http://myip.dnsomatic.com/">I</a><i></i><a href="http://www.omeuip.com/">P</a>
             <a href="http://whatismyipaddress.com/">My</a><i></i><a href="https://whatismyip.com.br/">IP</a>
             <a href="https://ipleak.net/">DNS</a></li>
+          <li><a href="https://imgbb.com/">ImgBB</a></li>
+          <li><a href="https://imgur.com/">Imgur</a></li>
+          <li><a href="https://www.kaggle.com/account/login">Kaggle</a></li>
+          <li><a href="https://accounts.logme.in/login.aspx?">LogMeIn</a> <a href="http://User:321321@192.168.1.5:8000/">Shut</a><i></i><a
+
+              href="http://User:321321@192.168.1.5:8000/?action=System.Shutdown">down</a></li>
           <li><a href="https://www.no-ip.com/login/">No-IP</a></li>
+          <li><a href="https://onedrive.live.com/">OneDrive</a></li>
+          <li><a href="http://ow.ly/url/shorten-url">OwLy</a></li>
+          <li><a href="https://www.sendspace.com/">SendSpace</a></li>
+          <li><a href="https://supabase.com/dashboard">Supabase</a></li>
+          <li><a href="http://tinyurl.com/">TinyUrl</a></li>
+          <li><a href="https://login.ubuntu.com/">Ubuntu One</a></li>
           <li><a href="https://unblockit.one/">Unblockit</a></li>
+          <li><a href="https://wetransfer.com/">WeTransfer<br>
+            </a></li>
           <li><a href="https://www.whoishostingthis.com/">WhoisHosting</a></li>
           <li><a href="https://www.ultratools.com/tools/ipWhoisLookup">WhoisIP</a>
             <a href="http://www.hcidata.info/host2ip.htm">Host2IP</a></li>
         </ul>
-        <ul>
-          <li><a href="https://goo.gl/">Goo.gl</a> <a href="http://ow.ly/url/shorten-url">OwLy</a>
-            <a href="https://imgur.com/">Imgur</a></li>
-          <li><a href="http://tinyurl.com/">TinyUrl</a> <a href="https://imgbb.com/">ImgBB</a></li>
-        </ul>
-        <ul>
-          <li><a href="http://escreverdireito.com/">ED</a> <a href="https://www.facebook.com/escreverdireito">FB</a>
-            <a href="http://adv.escreverdireito.com/">RV</a></li>
-          <li><a href="http://example.com/">Example</a><i></i><a href="https://example.net/">2</a><i></i><a
-
-              href="https://example.org/">3</a><i></i><a href="https://example.edu/">4</a></li>
-          <li><a class="b" href="https://www.weblx.pt/whmcs/clientarea.php">WebLX</a>
-            <a class="b" href="http://www.escreverdireito.com/cpanel">CP</a></li>
-        </ul>
-        <ul>
-          <li><a href="http://www.android.com/devicemanager">AndroidDM</a></li>
-        </ul>
       </section>
       <section id="tv-radio">
-        <h2>TV/Radio <small>79</small></h2>
+        <h2>TV/Radio <small>22</small></h2>
         <ul>
           <li><a href="http://irisonline.pt/">IRIS Online</a> <a href="https://nostv.pt/#/">TV</a></li>
           <li><a class="b" href="https://areadecliente.nos.pt/">NOS</a> <a class="b"
 
               href="http://www.nos.pt/particulares/televisao/guia-tv/Pages/default.aspx">Guia</a></li>
-        </ul>
-        <ul>
           <li><a href="https://arquivos.rtp.pt/programas?f_genre=14&amp;show_order=1">RTP
               Arq</a> <a href="https://arquivos.rtp.pt/programas/historia-essencial-de-portugal/">HEP</a>
             <a href="https://arquivos.rtp.pt/programas/horizontes-da-memoria-temporada-i/">HM</a><span
@@ -511,17 +453,13 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
           <li><a href="http://tv.gforum.tv/country/portugal/">TVG</a> <a href="http://tudotvonline.com/">Tudo</a>
             <a href="http://tudotv.tv/">TV</a></li>
           <li><a href="http://www.ustream.tv/">Ustream</a> <a href="http://veetle.com/">Veetle</a></li>
-        </ul>
-        <ul>
           <li><a href="http://biotelevisao.com/programacion/">Bio</a> <a href="http://www.discoverychannel.com.pt/guia-tv/">D</a>
             <a href="http://natgeotv.com/pt/programacao/semanal">G</a> <a href="http://odisseia.pt/programacion/">O</a>
             <a href="http://www.travelchannel.com.pt/tvguide.asp">T</a></li>
           <li><a href="http://www.canaldehistoria.pt/vertv/hoyenhistoria">History</a>
             <a href="http://www.nos.pt/particulares/televisao/guia-tv/Pages/channel.aspx?channel=19#">Prg</a></li>
-          <li><a href="canalhollywood.pt">Hollyoowd</a> <a href="http://www.nos.pt/particulares/televisao/guia-tv/Pages/channel.aspx?channel=13#">Prg</a></li>
+          <li><a href="https://canalhollywood.pt/">Hollywood</a> <a href="http://www.nos.pt/particulares/televisao/guia-tv/Pages/channel.aspx?channel=13#">Prg</a></li>
           <li><a href="http://www.sporttv.pt/#programacao">SporTV</a> <a href="http://www.nos.pt/particulares/televisao/guia-tv/Pages/channel.aspx?channel=137#">Prg</a></li>
-        </ul>
-        <ul>
           <li><a href="http://www.rtp.pt/play/popup/antena2">Antena2</a> <a href="http://www.rtp.pt/play/p286/em-sintonia-com-antonio-cartaxo">ES</a>
             <a href="http://www.rtp.pt/play/p415/e240477/memoria#">AC</a> <a href="https://www.rtp.pt/play/p1483/visita-guiada-I">VG</a>
             <a href="http://www.radioonline.com.pt/#radio-5-fm">5</a></li>
@@ -561,7 +499,7 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
         </ul>
       </section>
       <section id="videos">
-        <h2>Videos <small>110</small></h2>
+        <h2>Videos <small>23</small></h2>
         <ul>
           <li><a href="http://get.adobe.com/br/flashplayer/">Flash</a> <a href="http://isflashinstalled.com/">Test</a><i></i><a
 
@@ -576,8 +514,6 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
           <li><a href="https://www.whatsmybrowser.org/">MyBrowser</a> <a href="https://developers.whatismybrowser.com/useragents/explore/">U</a><i></i><a
 
               href="https://udger.com/resources/ua-list">Agents</a></li>
-        </ul>
-        <ul>
           <li><a class="b" href="http://catchvideo.net/">Catch</a> <a class="b"
 
               href="https://www.videograbber.net/">Vid</a> <a class="b" href="https://www.grabfrom.com/">Mp</a><i></i><a
@@ -665,16 +601,50 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
             <a href="https://streamfare.com/foxnews.html">F</a><i></i><a href="https://planetnews.com/live/fox-news.html">N</a></li>
         </ul>
       </section>
-      <section id="games">
-        <h2>Games <small>62</small></h2>
+      <section id="cont">
+        <h2>Cont <small>1</small></h2>
         <ul>
-          <li><a class="b" href="https://www.btvsports.lol/">B</a><i></i><a class="b"
+          <li><a href="https://7maravilhas.pt/">7Maravilhas</a></li>
+          <li><a href="http://www.android.com/devicemanager">AndroidDM</a></li>
+          <li><a href="https://www.nayuki.io/res/full-screen-clock-javascript/full-screen-clock-24hr-with-seconds.html">Clock</a></li>
+          <li><a href="https://edition.cnn.com/">CNN</a> </li>
+          <li><a href="https://codecguide.com/download_kl_old.htm">Codec Guide</a></li>
+          <li><a href="http://www.agencia.ecclesia.pt/portal/">Eccl</a> <a href="http://w2.vatican.va/content/vatican/pt.html">SS</a>
+            <a href="https://www.vaticannews.va/pt.html">VN</a> <a href="https://www.acidigital.com/">ACI</a>
+            <a href="http://www.snpcultura.org/">PC</a></li>
+          <li><a href="https://elpais.com/">EL Pays</a></li>
+          <li><a href="https://www.lefigaro.fr/">Le Figaro</a></li>
+          <li><a href="https://links.twibright.com/download/binaries/win32/">Links
+              Browser<br>
+            </a></li>
+          <li><a href="https://www.rodonorte.pt/pt/">RodoNorte</a></li>
+          <li><a href="https://www.skepticsannotatedbible.com/index.htm">SAB</a>
+            <a href="https://www.bibliacatolica.com.br/">AM</a> <a href="https://www.bibliaonline.com.br/">B</a><i></i><a
 
-              href="https://www.btvsports.pw/">TV</a> <a class="b" href="https://de.sportplus.live/football/primeira-liga/">Sports</a>
-            <a class="b" href="http://chatango.com/login">Chat</a> <a class="b"
+              href="https://www.bibliaonline.com.br/vc/index">O</a><i></i><a href="https://www.bibliaonline.com.br/vc/busca?q=">p</a>
+            <a href="https://www.bibliacatolica.com.br/">BC</a> <a href="https://www.kingjamesbibleonline.org/">K</a><i></i><a
 
-              href="http://btvchatbox.chatango.com/">TV</a></li>
-          <li><a href="https://ondebola.com/">Calendar</a> <a href="https://apostalegal.pt/onde-ver-jogos/">OndeVer</a></li>
+              href="https://www.biblegateway.com/versions/King-James-Version-KJV-Bible/#booklist">J</a></li>
+        </ul>
+      </section>
+      <section id="games">
+        <h2>Games <small>23</small></h2>
+        <ul>
+          <li><a href="https://apostalegal.pt/onde-ver-jogos/">Bola</a> <a href="https://ondebola.com/">Onde
+              Ver</a><br>
+            <a href="https://www.btvsports.lol/"><span class="b"></span></a></li>
+          <li><a href="http://www.abola.pt/">Bola</a> <a href="http://www.abola.pt/abolatv/">TV</a>
+            <a href="http://www.abola.pt/resultados/">Internac</a><br>
+            <a href="https://www.btvsports.lol/"><span class="b"></span></a></li>
+          <li><a href="https://www.btvsports.lol/"><span class="b">B</span><span
+
+                class="b">TV</span></a><span class="b"></span> <a href="https://www.btvsports.org/">Sports</a></li>
+          <li><a class="b" href="http://chatango.com/login">Chatango</a> <a class="b"
+
+              href="http://btvchatbox.chatango.com/">Box</a></li>
+          <li><a href="http://darebee.com/">Darebee</a><i></i><a href="https://www.youtube.com/channel/UCXe7DaqwzCQUkneU38FeUGg">Y</a>
+            <a href="http://www.menshealth.co.uk/workout">MH</a> <a href="https://workoutlabs.com/exercise-guide/">W</a>
+            <a href="https://www.spotebi.com/exercise-guide/">S</a> <a href="https://lazarangelov.academy/challenges/">L</a></li>
           <li><a class="b" href="http://gofirstrow.eu/">Gofirstrow</a><i></i><a
 
               class="b" href="https://firstsrowsports.tv/soccer">2</a><i></i><a
@@ -682,36 +652,23 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
               class="b" href="http://www.firstrows.net/">3</a><i></i><a class="b"
 
               href="http://firstr0w.eu/">4</a><i></i><a class="b" href="http://xn--firstrowspors-7vc.eu/">5</a></li>
+          <li><a href="http://www.ojogo.pt/">Jogo</a> <a href="http://www.ojogo.pt/jogosemdirecto/">Directo</a></li>
           <li><a href="http://www.livescore.com/soccer/portugal/">LiveScore</a>
             <a href="http://www.futbol24.com/Live/">F24</a> <a href="http://pt.soccerway.com/">SW</a></li>
-          <li><a href="http://www.messitv.net/">MessiTV</a> <a href="https://vipleague.im/football-schedule-streaming-links">1</a>
-            <a href="https://www.vipboxtv.sk/football-stream">2</a> <a href="https://m.livetv.sx/pt/">3</a></li>
+          <li><a href="https://m.livetv.sx/pt/">LiveTV</a></li>
+          <li><a href="http://sapo.miniclip.com/games/pt/">Miniclip</a></li>
           <li><a href="http://www.meusresultados.com/futebol/portugal/primeira-liga/">MyResults</a></li>
+          <li><a href="https://my.secondlife.com/">My SL</a> <a href="http://ffform.blogspot.pt/">Ffform</a></li>
           <li><a href="http://www.ngolos.com/">NGolos</a> <a href="http://www.okgoals.com/portugal.php">OKGoals</a>
             <a href="https://hoofoot.com/?idp=92">HF</a></li>
           <li><a href="https://www.radios.com.br/futebol">Radios</a> <a href="https://onlineradiobox.com/uk/genre/sports/">Sports</a></li>
           <li><a href="http://www.rojadirecta.eu/">Roja</a><i></i><a href="https://rojadirectaz.top/">Directa</a>
             <a href="https://rojadirectaenhd.net/">HD</a></li>
-          <li><a href="http://www.sofascore.com/pt/">SofaScore</a> <a href="http://www.sofascore.com/pt/favoritos">Fav</a>
-            <a href="https://www.sofascore.com/football/portugal">PT</a></li>
-          <li><a href="https://streamwoop.net/sport/soccer-2">Streamwoop</a></li>
-          <li><a href="http://www.tvsportstvdez.com/sport-tv-sportv-1-online-e-gratis-e-directo/">TVdez</a></li>
-          <li><a href="http://www.tvtuga.com/">TvTuga</a> <a href="http://www.tvtugaforum.com/">Forum</a></li>
-        </ul>
-        <ul>
-          <li><a href="http://www.abola.pt/">Bola</a> <a href="http://www.abola.pt/abolatv/">TV</a>
-            <a href="http://www.abola.pt/resultados/">Internac</a></li>
-          <li><a href="http://www.ojogo.pt/">Jogo</a> <a href="http://www.ojogo.pt/jogosemdirecto/">Directo</a></li>
+          <li><a href="https://www.sofascore.com/pt">SofaScore</a> <a href="https://www.sofascore.com/pt/favorites">Favoritos</a>
+            <a href="https://www.sofascore.com/pt/football/portugal">PT</a></li>
           <li><a href="http://www.record.xl.pt/">Record</a> <a href="http://www.record.xl.pt/resultados/1a_liga/calendario/default.aspx">1.a</a>
             <a href="http://www.record.xl.pt/resultados/liga_campeoes/calendario/default.aspx">LC</a>
             <a href="http://www.record.xl.pt/resultados/liga_europa/calendario/default.aspx">LE</a></li>
-        </ul>
-        <ul>
-          <li><a href="http://darebee.com/">Darebee</a><i></i><a href="https://www.youtube.com/channel/UCXe7DaqwzCQUkneU38FeUGg">Y</a>
-            <a href="http://www.menshealth.co.uk/workout">MH</a> <a href="https://workoutlabs.com/exercise-guide/">W</a>
-            <a href="https://www.spotebi.com/exercise-guide/">S</a> <a href="https://lazarangelov.academy/challenges/">L</a></li>
-          <li><a href="http://sapo.miniclip.com/games/pt/">Miniclip</a></li>
-          <li><a href="https://my.secondlife.com/">My SL</a> <a href="http://ffform.blogspot.pt/">Ffform</a></li>
           <li><a href="http://www.findallwords.com/wordfinder_index_pt.php">Srabble</a>
             <a href="https://www.wordplays.com/pt/gerador-de-anagrama">Solver</a></li>
           <li><a href="http://secondlife.com/support/downloads/">SL</a> <a href="http://secondlife.com/destination/">D</a>
@@ -719,98 +676,34 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
             <a href="http://status.secondlifegrid.net/">S</a></li>
           <li><a href="http://worldwidetelescope.org/webclient/">Telescope</a></li>
           <li><a href="http://www.live2play.net/jogo/trivia/">Trivial</a></li>
+          <li><a href="https://www.tvtuga.com/">TvTuga</a></li>
+          <li><a href="https://www.vipboxtv.sk/football-stream">VipBoxTV</a></li>
         </ul>
       </section>
-      <section id="jobs">
-        <h2>Jobs <small>38</small></h2>
+      <section id="ai">
+        <h2>AI <small>16</small></h2>
         <ul>
-          <li><a class="b" href="https://www.bep.gov.pt/">BEP</a> <a class="b"
-
-              href="https://www.sgu.gov.pt/v3/login.aspx">LOG</a> <a class="b"
-
-              href="https://www.bep.gov.pt/Pages/ReservaRecrutamento/Conteudos/Documentacao.aspx">AP</a><span
-
-              class="s">-</span><a class="b" href="https://www.bep.gov.pt/Pages/ReservaRecrutamento/Conteudos/Noticias.aspx">N</a></li>
-          <li><a href="https://noticiasbeb.blogspot.com/">Blog Emprego</a></li>
-          <li><a href="http://www.bonsempregos.com/emprego-porto">BonsEmpregos</a></li>
-          <li><a href="http://www.careerjet.pt/buscar/empregos?s=&amp;l=Porto">CareerJet</a></li>
-          <li><a href="http://www.ofertas-emprego.net/">Centro</a></li>
-          <li><a class="b" href="https://recrutamentocmp.cm-porto.pt/procedimentos">CMP</a>
-            <a class="b" href="http://balcaovirtual.cm-porto.pt/PT/cidadaos/guiatematico/edu_emp/emp_at_prof/empregonaautarquia/procedimentosconcursaisadecorrer/PCCATTS/Paginas/PCCATTS.aspx">1</a><i></i><a
-
-              class="b" href="http://balcaovirtual.cm-porto.pt/PT/cidadaos/guiatematico/edu_emp/emp_at_prof/empregonaautarquia/procedimentosconcursaisadecorrer/TSATAO/Paginas/TSATAO.aspx">2</a><i></i><a
-
-              class="b" href="http://balcaovirtual.cm-porto.pt/PT/cidadaos/guiatematico/edu_emp/emp_at_prof/empregonaautarquia/procedimentosconcursaisadecorrer/14a21/Paginas/14a21.aspx">3</a><i></i><a
-
-              class="b" href="https://recrutamentocmp.cm-porto.pt/bpm/job-offer/view-in-detail?id=63">4</a>
-            <a class="b" href="https://dre.pt/web/guest/pesquisa-avancada/-/asearch/advanced/maximized?types=SERIEII&amp;texto=procedimento+concursal&amp;emissor=Munic%C3%ADpio+do+Porto&amp;order=whenSearchable&amp;sortOrder=DESC&amp;search=Pesquisar&amp;fpb=dHJ1ZQ%3D%3D">+</a><i></i><a
-
-              class="b" href="https://dre.pt/web/guest/pesquisa-avancada/-/asearch/advanced/maximized?types=SERIEII&amp;texto=procedimento+concursal&amp;emissor=Munic%C3%ADpio+de+Matosinhos&amp;order=whenSearchable&amp;sortOrder=DESC&amp;search=Pesquisar&amp;fpb=dHJ1ZQ%3D%3D">+</a><i></i><a
-
-              class="b" href="https://dre.pt/web/guest/pesquisa-avancada/-/asearch/advanced/maximized?types=SERIEII&amp;texto=procedimento+concursal&amp;emissor=Munic%C3%ADpio+de+Vila+Nova+de+Gaia&amp;order=whenSearchable&amp;sortOrder=DESC&amp;search=Pesquisar&amp;fpb=dHJ1ZQ%3D%3D">+</a>
-            <a class="b" href="https://www.cm-gondomar.pt/balcao-virtual/recursos-humanos/">G</a></li>
-          <li><a class="b" href="https://dre.pt/web/guest/pesquisa-avancada/-/asearch/advanced/maximized?sort=whenSearchable&amp;types=SERIEII&amp;texto=procedimento+concursal&amp;search=Pesquisar&amp;sortOrder=DESC">ConcursosDR</a></li>
-          <li><a href="http://www.custojusto.pt/portugal/emprego-oferta">CustoJusto</a></li>
-          <li><a href="http://www.alertaemprego.pt/">E-Alertas</a></li>
-          <li><a href="http://www.empregosonline.pt/Ofertas/Zona.aspx?zon=15">E-Online</a></li>
-          <li><a href="https://www.emprego.pt/jobs/porto">EmpregoPT</a></li>
-          <li><a href="http://expressoemprego.pt/emprego/pesquisa/funcao/porto/categoria/">Expresso</a>
-            <a href="http://expressoemprego.pt/emprego/pesquisa/query/localizacao/categoria">Jur</a></li>
-          <li><a href="http://iefponline.iefp.pt/">IEFP</a></li>
-          <li><a href="http://www.indeed.pt/jobs?q=&amp;l=Porto">Indeed</a> <a
-
-              href="https://www.indeed.pt/ofertas?q=jur%C3%ADdico&amp;l=Porto">Jur</a></li>
-          <li><a href="http://pt.jobrapido.com/Ofertas-de-Emprego-para-Jurista">JobRapido</a></li>
-          <li><a href="https://pt.jooble.org/emprego/Porto">Jooble</a></li>
-          <li><a href="http://empregos.kazulo.pt/empregos/index.php?job_keyword=&amp;job_location=porto&amp;submit=+Pesquisar&amp;action=getempregos">Kazulo</a></li>
-          <li><a class="b" href="http://www.net-empregos.com/listagem_livre2.asp?ZONA=2&amp;CATEGORIA=0&amp;CHAVES=">NetEmpregos</a>
-            <a class="b" href="http://www.net-empregos.com/listagem_livre2_2.asp?CHAVES=jur%EDdico&amp;ZONA=2&amp;cidade=">Jur</a></li>
-          <li><a href="http://www.ofertademprego.pt/">Ofertas</a></li>
-          <li><a href="http://porto.olx.pt/emprego-cat-190">Olx</a></li>
-          <li><a href="http://emprego.sapo.pt/emprego/ofertas.htm/pais/portugal/distrito/porto">Sapo</a>
-            <a href="http://emprego.sapo.pt/emprego/ofertas.htm/pais/portugal/distrito/porto/categoria/juridico">Jur</a></li>
-          <li><a href="http://www.trabalhando.pt/">TrabalhandoPT</a></li>
-          <li><a href="http://emprego.trovit.pt/index.php/cod.search_jobs/where_d.Porto/sug.1/">Trovit</a></li>
-        </ul>
-      </section>
-      <section id="mobile">
-        <h2>Mobile <small>40</small></h2>
-        <ul>
-          <li><a class="b" href="http://m.abola.pt/">A Bola</a> <a class="b" href="http://m.abola.pt/diretos.aspx">JD</a>
-            <a class="b" href="http://m.ojogo.pt/m/liveMatches">LM</a></li>
-          <li><a class="b" href="http://m.accuweather.com/pt/pt/porto/275317/weather-forecast/275317">AccuWeather</a></li>
-          <li><a href="https://m.caixadirecta.cgd.pt/">CGD</a></li>
-          <li><a href="https://m.chaturbate.com/">Chat</a></li>
-          <li><a href="https://drive.google.com/drive/mobile/my-drive">Drive</a></li>
-          <li><a href="http://www.dropbox.com/m">Dropbox</a> <a href="https://www.dropbox.com/m/browse?path=%2FPublic">Pub</a></li>
-          <li><a href="http://m.ebay.com/">Ebay</a></li>
-          <li><a href="http://m.facebook.com/?sk=h_chr">Face</a> <a href="http://mbasic.facebook.com/?sk=h_chr">Basic</a></li>
-          <li><a href="http://mobile.fatsecret.pt/calorias-nutri%E7%E3o/">FatSecret</a><i></i><a
-
-              href="https://www.fatsecret.pt/calorias-nutri%C3%A7%C3%A3o/">2</a>
-            <a href="https://www.yazio.com/pt/alimentos/">Y</a> <a href="https://www.myfitnesspal.com/food/search">F</a></li>
-          <li><a href="http://m.gmail.com/">Gmail</a> <a href="http://mail.google.com/mail/?ui=html">Html</a></li>
-          <li><a href="http://www.google.com/m">Google</a> <a href="https://m.google.com/app/basic/">+</a>
-            <a href="https://googleweblight.com/?lite_url=">Lite</a></li>
-          <li><a href="http://news.google.pt/news/i/">Noticias</a> <a href="http://news.google.pt/news/i/?edchanged=1&amp;ned=us">U</a><i></i><a
-
-              href="http://news.google.pt/news/i/?edchanged=1&amp;ned=uk">I</a><i></i><a
-
-              href="http://news.google.pt/news/i/?edchanged=1&amp;ned=es_us">E</a><i></i><a
-
-              href="http://news.google.pt/news/i/?edchanged=1&amp;ned=fr">F</a></li>
-          <li><a href="https://m.facebook.com/messages/?ref_component=mbasic_home_header">Messenger</a></li>
-          <li><a href="http://mobile.netvibes.com/#%21/feeds">NetVibes</a></li>
-          <li><a href="http://m.publico.pt/">Publico</a></li>
-          <li><a href="https://m.reddit.com/r/portugal?sort=new">RedditPTnew</a></li>
-          <li><a href="http://www.rtp.pt/multimediahtml/emissaotv/rtp1">RTP Play</a></li>
-          <li><a href="http://webkit.m.sapo.pt/?fullMenu&amp;fromHpHeader">Sapo</a>
-            <a href="http://m.cinema.sapo.pt/">Cinema</a></li>
-          <li><a href="https://translate.google.com/m?hl=en&amp;sl=auto&amp;tl=pt">Tradutor</a></li>
-          <li><a href="http://m.tsf.pt/m/home">TSF</a></li>
-          <li><a href="https://mobile.twitter.com/session/new">Twitter</a> <a href="https://mobile.twitter.com/search">Trend</a></li>
-          <li><a href="http://pt.m.wikipedia.org/">Wiki</a> <a href="https://pt.m.wikipedia.org/w/index.php?title=Especial:Pesquisar&amp;search=">Search</a></li>
-          <li><a href="http://m.youtube.com/">YouTube</a></li>
+          <li><a href="https://arena.ai/">Arena LLM</a></li>
+          <li><a href="https://claude.ai/new">Claude</a> <a href="https://claude.ai/new#settings/usage">Usage</a>
+            <a href="https://status.claude.com/">Status<br>
+            </a></li>
+          <li><a href="https://chatgpt.com/">ChatGPT</a> <a href="https://chatgpt.com/#settings/Usage">Usage</a>
+            <a href="https://status.openai.com/">Status</a><a href="https://chatgpt.com/#settings/Usage"><br>
+            </a></li>
+          <li><a href="https://copilot.microsoft.com">Copilot</a></li>
+          <li><a href="https://chat.deepseek.com/">DeepSeek</a></li>
+          <li><a href="https://gemini.google.com">Gemini</a> <a href="https://notebook.google.com/">Notebook</a></li>
+          <li><a href="https://aistudio.google.com/prompts/new_chat">Google AI
+              Studio</a></li>
+          <li><a href="https://grok.com/">Grok</a></li>
+          <li><a href="https://console.groq.com/playground">Groq Playground</a></li>
+          <li><a href="https://huggingface.co/models">Hugging Face</a> <a href="https://huggingface.co/chat/">Chat</a></li>
+          <li><a href="https://www.kimi.ai/">Kimi</a></li>
+          <li><a href="https://agent.minimax.io/">MiniMax</a></li>
+          <li><a href="https://www.perplexity.ai">Perplexity</a></li>
+          <li><a href="https://chat.qwen.ai/">Qwen</a></li>
+          <li><a href="https://venice.ai/chat/agent">Venice</a></li>
+          <li><a href="https://z.ai/chat">Z.AI</a></li>
         </ul>
       </section>
     </main>
@@ -819,8 +712,17 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
 (function () {
   var q = document.getElementById('q'), first = null;
   function all(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
-  var links = all('main a');
-  links.forEach(function (a) { a.title = a.hostname || a.getAttribute('href'); });
+  var links = [];
+  function refresh() {
+    links = all('main a');
+    links.forEach(function (a) { a.title = a.hostname || a.getAttribute('href'); });
+    all('main section').forEach(function (s) {
+      var n = all('li', s).length;
+      s.querySelector('h2 small').textContent = n;
+    });
+  }
+
+  refresh();
   function filter() {
     var terms = q.value.toLowerCase().split(/\s+/).filter(Boolean);
     first = null;
@@ -850,6 +752,5 @@ footer::after{content:"_";color:var(--green);animation:blink 1s steps(1) infinit
     if (e.key === '/' && document.activeElement !== q) { e.preventDefault(); q.focus(); }
   });
 })();
-</script>
-  </body>
+</script> </body>
 </html>
